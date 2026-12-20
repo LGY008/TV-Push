@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-react/
+.npm-cache/
+bin/platform-tools.zip
+*.log
+.DS_Store
+
+# 本地工作区数据 / 临时脚本,不发布
+.workbuddy/
+# 第三方 APK 与另一个独立项目,不发布
+apk/
+PT-InfoHelper/
